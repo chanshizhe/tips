@@ -1,2 +1,18 @@
-furst'
-node_modules
+node_modules/
+.svelte-kit/
+build/
+dist/
+*.log
+.env
+.env.*
+
+# Tauri / Rust
+src-tauri/target/
+target/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

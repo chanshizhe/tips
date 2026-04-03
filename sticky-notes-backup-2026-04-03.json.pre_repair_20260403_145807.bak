@@ -1,0 +1,159 @@
+﻿{
+  "version": "1.0.0",
+  "notes": [
+    {
+      "id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "title": "鎴戠殑渚跨",
+      "color": "yellow",
+      "created_at": "2026-04-02T22:19:44.527+08:00",
+      "updated_at": "2026-04-02T22:19:44.527+08:00",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "size": {
+        "width": 380,
+        "height": 520
+      }
+    },
+    {
+      "id": "1952a020-e0b6-4652-820d-1d3974561a70",
+      "title": "鎴戠殑渚跨",
+      "color": "yellow",
+      "created_at": "2026-04-02T22:19:44.527+08:00",
+      "updated_at": "2026-04-02T22:19:44.527+08:00",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "size": {
+        "width": 380,
+        "height": 520
+      }
+    },
+    {
+      "id": "52508279-4cdb-456c-8d04-bdd6b60d9cd5",
+      "title": "鏂颁究绛?,
+      "color": "yellow",
+      "created_at": "2026-04-02T22:36:54.086+08:00",
+      "updated_at": "2026-04-02T22:36:54.086+08:00",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "size": {
+        "width": 380,
+        "height": 520
+      }
+    }
+  ],
+  "todos": [
+    {
+      "id": "648606de-8b03-4b6e-930e-27dbb72b0124",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "澶╄瀺淇￠潰璇?,
+      "completed": false,
+      "start_date": "2026-04-03",
+      "end_date": "2026-04-03",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "location": "澶╄瀺淇″ぇ鍘?,
+      "created_at": "2026-04-02T23:39:38.154+08:00",
+      "updated_at": "2026-04-03T00:10:41.947+08:00",
+      "archived": false,
+      "deleted": false,
+      "deleted_at": null
+    },
+    {
+      "id": "e5470cb3-0ab1-4ce3-a1fb-c311244de208",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "浜斿彿妤煎紑浼?,
+      "completed": true,
+      "start_date": "2026-04-02",
+      "end_date": "2026-04-02",
+      "start_time": "14:00",
+      "end_time": null,
+      "location": "浜斿彿妤?,
+      "created_at": "2026-04-03T11:39:07.603+08:00",
+      "updated_at": "2026-04-03T11:39:11.662+08:00",
+      "archived": false,
+      "deleted": false,
+      "deleted_at": null
+    },
+    {
+      "id": "8d319a8e-dab4-4211-89e0-1e7887cf84c8",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "鍋ヨ韩",
+      "completed": false,
+      "start_date": "2026-04-03",
+      "end_date": "2026-04-03",
+      "start_time": "20:00",
+      "end_time": null,
+      "location": null,
+      "created_at": "2026-04-03T12:23:56.264+08:00",
+      "updated_at": "2026-04-03T12:23:56.264+08:00",
+      "archived": false,
+      "deleted": false,
+      "deleted_at": null
+    },
+    {
+      "id": "989b43cd-ef53-4a97-ba0b-8cf9e3b86afc",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "111",
+      "completed": false,
+      "start_date": "2026-04-03",
+      "end_date": "2026-04-04",
+      "start_time": null,
+      "end_time": null,
+      "location": null,
+      "created_at": "2026-04-03T12:28:55.365+08:00",
+      "updated_at": "2026-04-03T12:46:30.881+08:00",
+      "archived": false,
+      "deleted": true,
+      "deleted_at": "2026-04-03T12:46:30.881+08:00"
+    },
+    {
+      "id": "272b2225-5d8a-4d87-8406-63d8c1b534cf",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "111",
+      "completed": false,
+      "start_date": "2026-04-01",
+      "end_date": "2026-04-01",
+      "start_time": null,
+      "end_time": null,
+      "location": null,
+      "created_at": "2026-04-03T12:29:00.789+08:00",
+      "updated_at": "2026-04-03T12:46:30.237+08:00",
+      "archived": false,
+      "deleted": true,
+      "deleted_at": "2026-04-03T12:46:30.237+08:00"
+    },
+    {
+      "id": "a3faa855-a9fc-4bd4-94ee-10021bccaa3d",
+      "note_id": "157649a4-1ec5-45cd-85c2-747bef323ae0",
+      "content": "ACL 鍑虹粨鏋?,
+      "completed": false,
+      "start_date": "2026-04-03",
+      "end_date": "2026-04-04",
+      "start_time": "20:00",
+      "end_time": null,
+      "location": null,
+      "created_at": "2026-04-03T12:46:53.239+08:00",
+      "updated_at": "2026-04-03T12:46:53.239+08:00",
+      "archived": false,
+      "deleted": false,
+      "deleted_at": null
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "language": "zh-CN",
+    "auto_start": true,
+    "stay_on_bottom": true,
+    "default_note_color": "yellow",
+    "backup_enabled": true,
+    "backup_interval_days": 7,
+    "last_backup": null
+  },
+  "exported_at": "2026-04-03T14:06:20.980740100+08:00"
+}
