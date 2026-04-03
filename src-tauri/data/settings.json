@@ -1,0 +1,10 @@
+{
+  "theme": "auto",
+  "language": "zh-CN",
+  "auto_start": false,
+  "stay_on_bottom": true,
+  "default_note_color": "blue",
+  "backup_enabled": true,
+  "backup_interval_days": 3,
+  "last_backup": null
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #f0f0f0; }
+    .icon-container { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+    .icon-box { text-align: center; }
+    canvas { border: 1px solid #ddd; background: white; }
+  </style>
+</head>
+<body>
+  <div class="icon-container">
+    <div class="icon-box">
+      <canvas id="icon256" width="256" height="256"></canvas>
+      <p>256x256 (icon.ico base)</p>
+    </div>
+    <div class="icon-box">
+      <canvas id="icon128" width="128" height="128"></canvas>
+      <p>128x128</p>
+    </div>
+    <div class="icon-box">
+      <canvas id="icon32" width="32" height="32"></canvas>
+      <p>32x32</p>
+    </div>
+  </div>
+  <script>
+    function drawIcon(canvasId, size) {
+      const canvas = document.getElementById(canvasId);
+      const ctx = canvas.getContext('2d');
+      
+      // Background - Yellow sticky note
+      ctx.fillStyle = '#fef3c7';
+      ctx.fillRect(0, 0, size, size);
+      
+      // Folded corner
+      ctx.fillStyle = '#fde68a';
+      ctx.beginPath();
+      ctx.moveTo(size * 0.75, 0);
+      ctx.lineTo(size, 0);
+      ctx.lineTo(size, size * 0.25);
+      ctx.closePath();
+      ctx.fill();
+      
+      // Lines representing text
+      ctx.strokeStyle = '#92400e';
+      ctx.lineWidth = Math.max(2, size * 0.02);
+      ctx.lineCap = 'round';
+      
+      const lineY = [0.35, 0.5, 0.65];
+      lineY.forEach(y => {
+        ctx.beginPath();
+        ctx.moveTo(size * 0.15, size * y);
+        ctx.lineTo(size * 0.7, size * y);
+        ctx.stroke();
+      });
+      
+      // Checkmark
+      ctx.strokeStyle = '#10b981';
+      ctx.lineWidth = Math.max(3, size * 0.03);
+      ctx.beginPath();
+      ctx.moveTo(size * 0.75, size * 0.45);
+      ctx.lineTo(size * 0.85, size * 0.55);
+      ctx.lineTo(size * 0.95, size * 0.35);
+      ctx.stroke();
+      
+      // Border
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = Math.max(2, size * 0.015);
+      ctx.strokeRect(0, 0, size, size);
+    }
+    
+    drawIcon('icon256', 256);
+    drawIcon('icon128', 128);
+    drawIcon('icon32', 32);
+  </script>
+</body>
+</html>
